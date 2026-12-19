@@ -1,3 +1,3 @@
 # Javascript-coding-
 this is my repo
-Author - Khushi Ratanpara
+Author - Khushi Ratanpara mukeshbhai 
